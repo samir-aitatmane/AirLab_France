@@ -2,14 +2,6 @@
 
 > Plateforme de monitoring temps réel de la qualité de l'air et des données météorologiques en France.
 
-[![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://python.org)
-[![Streamlit](https://img.shields.io/badge/Streamlit-1.32+-red.svg)](https://streamlit.io)
-[![Supabase](https://img.shields.io/badge/Supabase-PostgreSQL-green.svg)](https://supabase.com)
-[![Railway](https://img.shields.io/badge/Deploy-Railway-blueviolet.svg)](https://railway.app)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-
----
-
 ## 🌐 Accès au dashboard
 
 🔗 **[https://airlabfrance-production.up.railway.app](https://airlabfrance-production.up.railway.app)**
